@@ -1,2 +1,137 @@
 # Financial-Forecasting-Dashboard
-Financial Forecasting Dashboard built in Power BI that combines Actuals, Budget, and Forecast data to analyze financial performance, track variances, and project future results through interactive visualizations and forecasting models.
+Financial Forecasting Dashboard
+Overview
+The Financial Forecasting Dashboard is a Power BI project designed to analyze historical financial performance, compare actual results against budgeted targets, and project future financial outcomes. The dashboard combines Actuals, Budget, and Forecast Assumptions datasets to provide business stakeholders with actionable insights for planning and decision-making.
+
+This project demonstrates data analytics, financial reporting, data modeling, and dashboard development skills commonly used by Data Analysts and Financial Analysts.
+
+Project Objectives
+Track Revenue, Operating Expenses, and Profit
+Compare Actual vs Budget performance
+Forecast future financial results
+Identify financial trends and variances
+Provide interactive reporting and drill-down capabilities
+Support data-driven business decisions
+Tools & Technologies
+Power BI
+Power Query
+DAX (Data Analysis Expressions)
+CSV Data Sources
+Data Modeling
+Dataset Structure
+Actuals.csv
+Contains historical financial transactions and performance metrics.
+
+Column	Description
+Date	Transaction Date
+Revenue	Actual Revenue
+Opex	Operating Expenses
+Department	Business Unit
+Region	Geographic Region
+Budget.csv
+Contains planned financial targets.
+
+Column	Description
+Date	Budget Period
+BudgetRevenue	Planned Revenue
+BudgetOpex	Planned Expenses
+Forecast_Assumptions.csv
+Contains growth assumptions used in forecasting calculations.
+
+Column	Description
+Year	Forecast Year
+RevenueGrowthPct	Expected Revenue Growth
+OpexGrowthPct	Expected Expense Growth
+Data Model
+The dashboard uses a star-schema style model:
+
+Date Table
+    |
+    ├── Actuals
+    ├── Budget
+    └── Forecast Assumptions
+The Date Table serves as the central dimension table used for time intelligence calculations and filtering.
+
+Key Metrics
+Revenue
+Measures total sales generated during the reporting period.
+
+Total Revenue =
+SUM(Actuals[Revenue])
+Operating Expenses
+Measures total business expenses.
+
+Total Opex =
+SUM(Actuals[Opex])
+Profit
+Calculates profitability.
+
+Total Profit =
+SUM(Actuals[Revenue]) -
+SUM(Actuals[Opex])
+Budget Variance
+Measures performance against budget targets.
+
+Revenue Variance =
+[Total Revenue] -
+SUM(Budget[BudgetRevenue])
+Dashboard Features
+Executive KPI Cards
+Total Revenue
+Total Expenses
+Total Profit
+Budget Variance
+Trend Analysis
+Revenue Trends
+Expense Trends
+Profit Trends
+Forecasting
+Future Revenue Projections
+Future Expense Projections
+Forecasted Profitability
+Interactive Filtering
+Users can filter by:
+
+Year
+Month
+Region
+Department
+Business Questions Answered
+Is revenue meeting budget expectations?
+Which regions are driving profitability?
+How are expenses trending over time?
+What is the projected financial outlook?
+Are we expected to exceed or miss budget targets?
+Skills Demonstrated
+Data Cleaning
+Data Modeling
+Financial Analysis
+Business Intelligence Reporting
+DAX Measure Development
+Variance Analysis
+Dashboard Design
+Forecasting Techniques
+Power BI Visualization
+Dashboard Preview
+Executive Summary
+Add screenshot here
+
+Revenue Analysis
+Add screenshot here
+
+Forecasting View
+Add screenshot here
+
+Future Enhancements
+Scenario Analysis (Best Case / Worst Case)
+Additional Forecast Years
+Automated Data Refresh
+Department-Level Forecasting
+Forecast Accuracy Tracking
+
+Author:
+Justin Long
+
+Aspiring Data Analyst focused on Power BI, SQL, Financial Analytics, and Business Intelligence solutions.
+
+LinkedIn: https://www.linkedin.com/in/justin-long-4b39218b/ 
