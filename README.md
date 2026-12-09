@@ -45,7 +45,7 @@ OpexGrowthPct	Expected Expense Growth
 Data Model
 The dashboard uses a star-schema style model:
 
-Date Table
+Date Table <br>
     | <br>
     ├── Actuals <br>
     ├── Budget <br>
