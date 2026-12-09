@@ -1,5 +1,8 @@
 # Financial-Forecasting-Dashboard
 Financial Forecasting Dashboard
+
+<img width="1160" height="657" alt="image" src="https://github.com/user-attachments/assets/acdd8660-427b-489f-822c-b10992e4ba98" />
+
 Overview
 The Financial Forecasting Dashboard is a Power BI project designed to analyze historical financial performance, compare actual results against budgeted targets, and project future financial outcomes. The dashboard combines Actuals, Budget, and Forecast Assumptions datasets to provide business stakeholders with actionable insights for planning and decision-making.
 
