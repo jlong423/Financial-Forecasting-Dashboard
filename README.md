@@ -45,11 +45,12 @@ OpexGrowthPct	Expected Expense Growth
 Data Model
 The dashboard uses a star-schema style model:
 
-Date Table
+Date Table<br>
     | <br>
     ├── Actuals <br>
     ├── Budget <br>
     └── Forecast Assumptions <br>
+    
 The Date Table serves as the central dimension table used for time intelligence calculations and filtering.
 
 Key Metrics
