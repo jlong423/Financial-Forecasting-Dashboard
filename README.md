@@ -95,7 +95,7 @@ Future Expense Projections<br>
 Forecasted Profitability<br>
 Interactive Filtering<br>
 
-Users can filter by:
+Users can filter by:<br>
 Year<br>
 Month<br>
 Region<br>
