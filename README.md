@@ -96,16 +96,16 @@ Forecasted Profitability<br>
 Interactive Filtering<br>
 
 Users can filter by:<br>
-Year<br>
-Month<br>
-Region<br>
-Department<br>
-Business Questions Answered
-Is revenue meeting budget expectations?
-Which regions are driving profitability?
-How are expenses trending over time?
-What is the projected financial outlook?
-Are we expected to exceed or miss budget targets?
+*Year<br>
+*Month<br>
+*Region<br>
+*Department<br>
+Business Questions Answered<br>
+Is revenue meeting budget expectations?<br>
+Which regions are driving profitability?<br>
+How are expenses trending over time?<br>
+What is the projected financial outlook?<br>
+Are we expected to exceed or miss budget targets?<br>
 Skills Demonstrated
 Data Cleaning
 Data Modeling
