@@ -79,21 +79,21 @@ Measures performance against budget targets.
 Revenue Variance =
 [Total Revenue] -
 SUM(Budget[BudgetRevenue])
-Dashboard Features
-Executive KPI Cards
-Total Revenue
-Total Expenses
-Total Profit
-Budget Variance
-Trend Analysis
-Revenue Trends
-Expense Trends
-Profit Trends
-Forecasting
-Future Revenue Projections
-Future Expense Projections
-Forecasted Profitability
-Interactive Filtering
+Dashboard Features<br>
+Executive KPI Cards<br>
+Total Revenue<br>
+Total Expenses<br>
+Total Profit<br>
+Budget Variance<br>
+Trend Analysis<br>
+Revenue Trends<br>
+Expense Trends<br>
+Profit Trends<br>
+Forecasting<br>
+Future Revenue Projections<br>
+Future Expense Projections<br>
+Forecasted Profitability<br>
+Interactive Filtering<br>
 Users can filter by:
 
 Year
