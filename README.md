@@ -96,10 +96,10 @@ Forecasted Profitability<br>
 Interactive Filtering<br>
 
 Users can filter by:<br>
-*Year<br>
-*Month<br>
-*Region<br>
-*Department<br>
+* Year<br>
+* Month<br>
+* Region<br>
+* Department<br>
 Business Questions Answered<br>
 Is revenue meeting budget expectations?<br>
 Which regions are driving profitability?<br>
