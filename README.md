@@ -105,12 +105,12 @@ Revenue Analysis<br>
 Revenue Variance<br>
 <img width="500" height="250" alt="Rev Variance" src="https://github.com/user-attachments/assets/c550bd44-d3a4-4411-a084-9c8ec5dcedce" />
 
-Future Enhancements
-Scenario Analysis (Best Case / Worst Case)
-Additional Forecast Years
-Automated Data Refresh
-Department-Level Forecasting
-Forecast Accuracy Tracking
+Future Enhancements<br>
+Scenario Analysis (Best Case / Worst Case)<br>
+Additional Forecast Years<br>
+Automated Data Refresh<br>
+Department-Level Forecasting<br>
+Forecast Accuracy Tracking<br>
 
 Author:
 Justin Long
