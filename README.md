@@ -23,29 +23,7 @@ CSV Data Sources
 Data Modeling
 Dataset Structure
 Actuals.csv
-Contains historical financial transactions and performance metrics.
 
-Column	Description
-Date	Transaction Date
-Revenue	Actual Revenue
-Opex	Operating Expenses
-Department	Business Unit
-Region	Geographic Region
-Budget.csv
-Contains planned financial targets.
-
-Column	Description
-Date	Budget Period
-BudgetRevenue	Planned Revenue
-BudgetOpex	Planned Expenses
-Forecast_Assumptions.csv
-Contains growth assumptions used in forecasting calculations.
-
-Column	Description
-Year	Forecast Year
-RevenueGrowthPct	Expected Revenue Growth
-OpexGrowthPct	Expected Expense Growth
-Data Model
 The dashboard uses a star-schema style model:
 
 Date Table <br>
@@ -96,10 +74,10 @@ Forecasted Profitability<br>
 Interactive Filtering<br>
 
 Users can filter by:<br>
-* Year<br>
-* Month<br>
-* Region<br>
-* Department<br>
+Year<br>
+Month<br>
+Region<br>
+Department<br>
 Business Questions Answered<br>
 Is revenue meeting budget expectations?<br>
 Which regions are driving profitability?<br>
@@ -117,11 +95,10 @@ Dashboard Design
 Forecasting Techniques
 Power BI Visualization
 Dashboard Preview
-Executive Summary
-Add screenshot here
+
 
 Revenue Analysis
-Add screenshot here
+<img width="500" height="250" alt="Total Rev   Budget Rev" src="https://github.com/user-attachments/assets/ccc1429b-5153-454a-a7ea-e80633bff7e3" />
 
 Forecasting View
 Add screenshot here
