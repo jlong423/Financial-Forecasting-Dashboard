@@ -94,12 +94,12 @@ Future Revenue Projections<br>
 Future Expense Projections<br>
 Forecasted Profitability<br>
 Interactive Filtering<br>
-Users can filter by:
 
-Year
-Month
-Region
-Department
+Users can filter by:
+Year<br>
+Month<br>
+Region<br>
+Department<br>
 Business Questions Answered
 Is revenue meeting budget expectations?
 Which regions are driving profitability?
