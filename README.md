@@ -100,8 +100,8 @@ Dashboard Preview
 Revenue Analysis<br>
 <img width="500" height="250" alt="Total Rev   Budget Rev" src="https://github.com/user-attachments/assets/ccc1429b-5153-454a-a7ea-e80633bff7e3" />
 
-Forecasting View
-Add screenshot here
+Revenue Variance<br>
+<img width="500" height="250" alt="Rev Variance" src="https://github.com/user-attachments/assets/c550bd44-d3a4-4411-a084-9c8ec5dcedce" />
 
 Future Enhancements
 Scenario Analysis (Best Case / Worst Case)
