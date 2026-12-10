@@ -78,12 +78,14 @@ Year<br>
 Month<br>
 Region<br>
 Department<br>
+
 Business Questions Answered<br>
 Is revenue meeting budget expectations?<br>
 Which regions are driving profitability?<br>
 How are expenses trending over time?<br>
 What is the projected financial outlook?<br>
 Are we expected to exceed or miss budget targets?<br>
+
 Skills Demonstrated
 Data Cleaning
 Data Modeling
