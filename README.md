@@ -97,7 +97,7 @@ Power BI Visualization
 Dashboard Preview
 
 
-Revenue Analysis
+Revenue Analysis<br>
 <img width="500" height="250" alt="Total Rev   Budget Rev" src="https://github.com/user-attachments/assets/ccc1429b-5153-454a-a7ea-e80633bff7e3" />
 
 Forecasting View
