@@ -86,17 +86,17 @@ How are expenses trending over time?<br>
 What is the projected financial outlook?<br>
 Are we expected to exceed or miss budget targets?<br>
 
-Skills Demonstrated
-Data Cleaning
-Data Modeling
-Financial Analysis
-Business Intelligence Reporting
-DAX Measure Development
-Variance Analysis
-Dashboard Design
-Forecasting Techniques
-Power BI Visualization
-Dashboard Preview
+Skills Demonstrated<br>
+Data Cleaning<br>
+Data Modeling<br>
+Financial Analysis<br>
+Business Intelligence Reporting<br>
+DAX Measure Development<br>
+Variance Analysis<br>
+Dashboard Design<br>
+Forecasting Techniques<br>
+Power BI Visualization<br>
+Dashboard Preview<br>
 
 
 Revenue Analysis<br>
